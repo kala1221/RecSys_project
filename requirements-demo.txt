@@ -1,0 +1,4 @@
+Cython>=3.0,<4
+numpy>=1.26,<3
+scipy>=1.11,<2
+setuptools>=68
