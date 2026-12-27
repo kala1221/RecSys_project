@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.so
+*.pyd
+# Course data and experiment outputs
+data_train.csv
+data_target_users_test.csv
+data_ICM_metadata.csv
+optuna_results.csv
